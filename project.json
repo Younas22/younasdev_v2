@@ -71,6 +71,30 @@
         "short_detail": "Urdu and English website for an Islamic learning centre, with courses, admissions, and a quarterly magazine."
     },
     {
+        "title": "Smile Dental Care Clinic",
+        "image": "smiledental.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://smiledentalcareclinickk.com/",
+        "tech_stack": [
+            "HTML",
+            "Tailwind CSS",
+            "JavaScript",
+            "PHP"
+        ],
+        "description": "Website for Smile Dental Care Clinic, a dental clinic in Kacha Khuh, Pakistan. Patients can look through the clinic, its treatments, and its doctors, see before and after results, and book an appointment on WhatsApp or by phone. The clinic adds new patient video reviews itself from a protected page.",
+        "features": [
+            "Appointments by WhatsApp or phone",
+            "15 dental services, from braces to root canal",
+            "Clinic photo tour and before and after gallery",
+            "Doctor profiles with qualifications",
+            "Patient video reviews, managed from a protected page",
+            "Service area list for nearby towns and villages",
+            "Local SEO titles and headings"
+        ],
+        "short_detail": "Dental clinic website with services, doctor profiles, video reviews, and WhatsApp appointments."
+    },
+    {
         "title": "HappyKoop",
         "image": "happykoop.jpg",
         "client": "Direct",

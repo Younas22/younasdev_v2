@@ -306,7 +306,7 @@ public function projectdetail($slug)
     }
 
     $seo = [
-        'title' => $project['title'] . ' — Laravel Project by Younas Dev',
+        'title' => $project['title'] . ' — ' . (in_array('Laravel', $project['tech_stack']) ? 'Laravel Project' : 'Web Project') . ' by Younas Dev',
         'description' => substr($project['short_detail'], 0, 160),
         'keywords' => implode(', ', $project['tech_stack']) . ', ' . $project['title'],
         'img' => asset('public/assets/images/project/' . $project['image'])

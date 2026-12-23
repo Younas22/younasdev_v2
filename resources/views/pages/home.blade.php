@@ -6,7 +6,7 @@
 
     // Selected work: text comes from project.json, so the Projects page stays the single source.
     $allProjects = collect(json_decode(file_get_contents(base_path('project.json')), true))->keyBy('title');
-    $work = collect(['PKWORLD' => 'pkworld', 'TeachME' => 'teachme', 'Dispofficine' => 'dispofficine', 'PHPTRAVELS' => 'phptravels'])
+    $work = collect(['PKWORLD' => 'pkworld', 'Khattak Hotel' => 'khattakhotel', 'Rinmora' => 'rinmora', 'Idara Al Iblagh' => 'idaraaliblagh', 'TeachME' => 'teachme', 'Dispofficine' => 'dispofficine', 'PHPTRAVELS' => 'phptravels'])
         ->filter(fn ($file, $title) => $allProjects->has($title));
 
     // 20 days x 20 emails: which dots become replies (40) and which of those become clients (8).
@@ -153,7 +153,7 @@
         </div>
         <div class="yd-work-grid">
             @foreach ($work as $title => $file)
-                <a class="yd-project" href="{{ url('project/' . strtolower($title)) }}">
+                <a class="yd-project" href="{{ url('project/' . strtolower(str_replace(' ', '-', $title))) }}">
                     <span class="yd-shot"><img src="{{ $img("home/$file.webp") }}" alt="{{ $title }} website" loading="lazy" width="900" height="415"></span>
                     <span class="yd-project-name">{{ $title }}</span>
                     <span class="yd-project-text">{{ $allProjects[$title]['short_detail'] }}</span>

@@ -1,5 +1,148 @@
 [
     {
+        "title": "Khattak Hotel",
+        "image": "khattakhotel.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://khattakhotel.com/",
+        "tech_stack": [
+            "PHP",
+            "Tailwind CSS",
+            "JavaScript",
+            "PWA"
+        ],
+        "description": "Website for Khattak Hotel, a family restaurant on GT Road in Kacha Khuh, Pakistan. Guests can search the full menu in English or Urdu, filter it by category, and check half and full portion prices before they order. The site also shows the dining halls and outdoor lawn, answers common questions, and gives directions for travelers on the highway.",
+        "features": [
+            "Menu search in English and Urdu",
+            "More than 20 menu categories with prices and portion sizes",
+            "Order by WhatsApp or phone",
+            "Video reels and a filterable photo gallery",
+            "Printed menu card viewer",
+            "Google Map with directions, plus an FAQ section",
+            "Installs to the phone's home screen"
+        ],
+        "short_detail": "Restaurant website with a searchable English and Urdu menu, video reels, and WhatsApp ordering."
+    },
+    {
+        "title": "Rinmora",
+        "image": "rinmora.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://rinmora.com/",
+        "tech_stack": [
+            "Next.js",
+            "React",
+            "Tailwind CSS",
+            "Vercel"
+        ],
+        "description": "E-commerce store for Rinmora, a women's handbag brand. Shoppers browse by category, open a quick view, save bags to a wishlist, and order with cash on delivery. The storefront is built with Next.js, and product images are served from a separate admin system.",
+        "features": [
+            "Shop with categories, new arrivals, and best sellers",
+            "Product quick view, wishlist, and cart",
+            "Customer accounts with order tracking",
+            "Cash on delivery",
+            "Sale prices with discount badges",
+            "Product search",
+            "Newsletter signup"
+        ],
+        "short_detail": "Online store for a women's handbag brand, with wishlist, quick view, and cash on delivery."
+    },
+    {
+        "title": "Idara Al Iblagh",
+        "image": "idaraaliblagh.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://idarahaliblagh.org/",
+        "tech_stack": [
+            "PHP",
+            "Tailwind CSS",
+            "JavaScript"
+        ],
+        "description": "Website for Idara al-Iblagh, an Islamic learning centre in Sadiqabad, Pakistan. The Urdu site reads right to left and has an English version. It covers departments and courses, explains admission requirements for each program, takes applications online, and publishes the centre's articles, videos, and quarterly magazine Irfan.",
+        "features": [
+            "Right-to-left Urdu layout with an English version",
+            "Course and department pages with durations",
+            "Admission requirements by program and an online application",
+            "Daily prayer times with Hijri and Gregorian dates",
+            "Blog, columnists, library, and quarterly magazine",
+            "Video and notice sections",
+            "Light and dark mode, with site search"
+        ],
+        "short_detail": "Urdu and English website for an Islamic learning centre, with courses, admissions, and a quarterly magazine."
+    },
+    {
+        "title": "HappyKoop",
+        "image": "happykoop.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://www.happykoop.be/",
+        "tech_stack": [
+            "Next.js",
+            "React",
+            "Tailwind CSS",
+            "Vercel"
+        ],
+        "description": "E-commerce store for HappyKoop in Bilzen, Belgium. Shoppers can switch between English and Dutch, filter products by category, price, and stock, and order in euros. The owner manages the store's content from an admin panel.",
+        "features": [
+            "English and Dutch storefront",
+            "Filters for category, price, and stock",
+            "Sorting by price, name, and newest",
+            "Product search by name or SKU",
+            "Cart and customer accounts",
+            "Card payments through a payment provider",
+            "Admin panel for store content"
+        ],
+        "short_detail": "English and Dutch online store for everyday products, delivered across Belgium."
+    },
+    {
+        "title": "Pizza G",
+        "image": "pizzag.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://pizzagkk.com/",
+        "tech_stack": [
+            "PHP",
+            "Tailwind CSS",
+            "JavaScript",
+            "PWA"
+        ],
+        "description": "Website for Pizza G, a pizza and fast food restaurant near Kacha Khuh Railway Station, Pakistan. Customers browse the menu and current deals, check whether their area gets free delivery, and place the order on WhatsApp or by phone. The mobile layout keeps menu, order, and call buttons at the bottom of the screen.",
+        "features": [
+            "Menu split into 12 categories",
+            "Deals that open a WhatsApp order",
+            "Tap to call on two numbers",
+            "List of free delivery areas",
+            "Photo gallery of the restaurant",
+            "Google Map with directions",
+            "Installs to the phone's home screen"
+        ],
+        "short_detail": "Fast food restaurant website with menu, deals, and WhatsApp ordering."
+    },
+    {
+        "title": "Pizza Hub Kacha Khuh",
+        "image": "pizzahub.jpg",
+        "client": "Direct",
+        "role": "Full Project Development",
+        "link": "https://pizzahubkk.com/",
+        "tech_stack": [
+            "PHP",
+            "Tailwind CSS",
+            "JavaScript",
+            "PWA"
+        ],
+        "description": "Website for Pizza Hub, a pizza delivery restaurant on Main GT Road in Kacha Khuh, Pakistan. The full menu is listed with photos and prices for every size, so customers can decide first and then order on WhatsApp or by phone. Page titles and headings are written for local searches.",
+        "features": [
+            "Full menu with photos and prices by size",
+            "14 menu categories",
+            "Hot deals with one-tap WhatsApp or call",
+            "List of delivery areas",
+            "Local SEO titles and headings",
+            "Fixed bottom menu",
+            "Installs to the phone's home screen"
+        ],
+        "short_detail": "Pizza delivery website with a full priced menu, hot deals, and WhatsApp ordering."
+    },
+    {
         "title": "PHPTRAVELS",
         "image": "phptravels.png",
         "client": "PHPTRAVELS",

@@ -6,7 +6,7 @@
 
     // Selected work: text comes from project.json, so the Projects page stays the single source.
     $allProjects = collect(json_decode(file_get_contents(base_path('project.json')), true))->keyBy('title');
-    $work = collect(['PHPTRAVELS' => 'phptravels', 'PKWORLD' => 'pkworld', 'TeachME' => 'teachme', 'Dispofficine' => 'dispofficine'])
+    $work = collect(['PKWORLD' => 'pkworld', 'TeachME' => 'teachme', 'Dispofficine' => 'dispofficine', 'PHPTRAVELS' => 'phptravels'])
         ->filter(fn ($file, $title) => $allProjects->has($title));
 
     // 20 days x 20 emails: which dots become replies (40) and which of those become clients (8).

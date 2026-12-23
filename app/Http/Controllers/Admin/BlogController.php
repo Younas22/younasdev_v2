@@ -180,7 +180,7 @@ class BlogController extends Controller
      
     if ($request->hasFile('featured_image')) { 
         $image = $request->file('featured_image');
-        $filename = time() . '_' . $image->getClientOriginalName();
+        $filename = time() . '_' . Str::slug(pathinfo($image->getClientOriginalName(), PATHINFO_FILENAME)) . '.' . $image->extension(); // extension from the file's content, never from the visitor
         
         // Create directory if not exists
         $directory = public_path('blog/images');
@@ -243,7 +243,7 @@ public function update(Request $request, BlogPost $post)
         }
         
         $image = $request->file('featured_image');
-        $filename = time() . '_' . $image->getClientOriginalName();
+        $filename = time() . '_' . Str::slug(pathinfo($image->getClientOriginalName(), PATHINFO_FILENAME)) . '.' . $image->extension(); // extension from the file's content, never from the visitor
         
         // Create directory if not exists
         $directory = public_path('blog/images');
@@ -371,7 +371,7 @@ public function update(Request $request, BlogPost $post)
 
         // Clean the filename: lowercase, replace spaces with hyphens
         $originalName = pathinfo($image->getClientOriginalName(), PATHINFO_FILENAME);
-        $extension = strtolower($image->getClientOriginalExtension()); // Ensure extension is lowercase
+        $extension = $image->extension(); // from the file's content, never from the visitor
         $safeName = strtolower(preg_replace('/\s+/', '-', $originalName)); // lowercase & replace spaces with -
         $filename = time() . '-' . $safeName . '.' . $extension;
 

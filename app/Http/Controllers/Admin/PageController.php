@@ -272,7 +272,7 @@ class PageController extends Controller
 
         try {
             $image = $request->file('upload');
-            $filename = time() . '_' . uniqid() . '.' . $image->getClientOriginalExtension();
+            $filename = time() . '_' . uniqid() . '.' . $image->extension();
             $path = $image->storeAs('pages/images', $filename, 'public');
             
             return response()->json([

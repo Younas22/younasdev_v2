@@ -29,17 +29,17 @@
                     <div class="hero-bio space-y-2" style="font-size:.92rem;line-height:1.2;color:white;">
                         <p>
                             Younas Dev is a Pakistan-based Software Engineer, Travel Tech Expert, and SaaS founder with
-                            <span style="color:#B1E78E;font-weight:600;">6+ years</span> of experience building revenue-driven digital systems.
+                            <span style="color:#B1E78E;font-weight:600;">7+ years</span> of experience building revenue-driven digital systems.
                             Specializes in <span style="color:#B1E78E;font-weight:600;">high-converting travel booking platforms</span>,
                             scalable <span style="color:#B1E78E;font-weight:600;">Laravel</span> applications, and
                             <span style="color:#B1E78E;font-weight:600;">Local SEO</span> strategies that generate real
                             <span style="color:#B1E78E;font-weight:600;">bookings, leads, and business growth</span>.
                         </p>
                         <p>
-                            Worked with <span style="color:#B1E78E;font-weight:600;">70+ clients</span> worldwide and generated over
-                            <span style="color:#B1E78E;font-weight:600;">10,000+ leads</span>. Built
+                            Worked with <span style="color:#B1E78E;font-weight:600;">100+ clients</span> worldwide and generated over
+                            <span style="color:#B1E78E;font-weight:600;">50,000+ leads</span>. Built
                             <a href="https://customernearme.com/" target="_blank" style="color:#B1E78E;font-weight:700;text-decoration:none;">CustomerNearMe</a>
-                            — a SaaS used by <span style="color:#B1E78E;font-weight:600;">350+ freelancers</span> to find and close clients faster —
+                            — a SaaS used by <span style="color:#B1E78E;font-weight:600;">1,000+ freelancers</span> to find and close clients faster —
                             and authored the
                             <a href="https://younasphere34.gumroad.com/l/8-ClientsBlueprint" target="_blank" style="color:#B1E78E;font-weight:700;text-decoration:none;">8 Clients Blueprint</a>,
                             a practical system for consistent client acquisition.
@@ -103,22 +103,22 @@
                     <!-- Stats -->
                     <div class="flex flex-wrap gap-0 pt-5 border-t" style="border-color:#111;">
                         <div class="text-center pr-5">
-                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">6+</div>
+                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">7+</div>
                             <div class="text-gray-600 mt-1" style="font-size:0.6rem;text-transform:uppercase;letter-spacing:.1em;">Years Exp</div>
                         </div>
                         <div class="w-px self-stretch mx-1" style="background:#111;"></div>
                         <div class="text-center px-5">
-                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">70+</div>
+                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">100+</div>
                             <div class="text-gray-600 mt-1" style="font-size:0.6rem;text-transform:uppercase;letter-spacing:.1em;">Clients</div>
                         </div>
                         <div class="w-px self-stretch mx-1" style="background:#111;"></div>
                         <div class="text-center px-5">
-                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">350+</div>
+                            <div class="font-black text-white" style="font-size:1.4rem;line-height:1;">1,000+</div>
                             <div class="text-gray-600 mt-1" style="font-size:0.6rem;text-transform:uppercase;letter-spacing:.1em;">SaaS Users</div>
                         </div>
                         <div class="w-px self-stretch mx-1" style="background:#111;"></div>
                         <div class="text-center pl-5">
-                            <div class="font-black" style="font-size:1.4rem;line-height:1;color:#B1E78E;">10K+</div>
+                            <div class="font-black" style="font-size:1.4rem;line-height:1;color:#B1E78E;">50K+</div>
                             <div class="text-gray-600 mt-1" style="font-size:0.6rem;text-transform:uppercase;letter-spacing:.1em;">Leads Generated</div>
                         </div>
                     </div>
@@ -280,7 +280,7 @@
                     <i class="fas fa-envelope"></i>
                     hello@younasdev.com
                 </a>
-                <p class="text-gray-600 text-xs">6+ Years · 70+ Clients · Fast Response</p>
+                <p class="text-gray-600 text-xs">7+ Years · 100+ Clients · Fast Response</p>
             </div>
 
             <div class="flex flex-wrap justify-center gap-2">

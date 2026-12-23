@@ -16,7 +16,7 @@ public function home()
 {
     $seo = [
         'title' => 'Younas Dev — PHP Laravel Developer & Travel Tech Expert | SaaS Builder',
-        'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 6+ years experience. Built CustomerNearMe (350+ users) and generated 10K+ leads for 70+ clients worldwide.',
+        'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 7+ years experience. Built CustomerNearMe (1,000+ users) and generated 50K+ leads for 100+ clients worldwide.',
         'keywords' => 'PHP Laravel developer, travel tech expert, SaaS developer, CustomerNearMe, 8 Clients Blueprint, freelance client hunting, Laravel developer Pakistan, hire web developer',
         'img' => asset('public/assets/images/personal/hero.png'),
         'url' => 'https://younasdev.com'
@@ -30,7 +30,7 @@ public function home()
             "url" => "https://younasdev.com",
             "image" => asset('public/assets/images/personal/hero.png'),
             "jobTitle" => "PHP Laravel Developer & Travel Tech Expert",
-            "description" => "Pakistan-based Software Engineer with 6+ years building travel booking platforms, scalable Laravel apps, and SaaS tools. Creator of CustomerNearMe and the 8 Clients Blueprint.",
+            "description" => "Pakistan-based Software Engineer with 7+ years building travel booking platforms, scalable Laravel apps, and SaaS tools. Creator of CustomerNearMe and the 8 Clients Blueprint.",
             "knowsAbout" => ["PHP Laravel", "Travel Tech", "SaaS Development", "Local SEO", "API Integration", "Freelance Client Acquisition"],
             "email" => "hello@younasdev.com",
             "telephone" => "+923460820722",
@@ -110,8 +110,8 @@ public function home()
         public function about()
     {
         $seo = [
-            'title' => 'About Younas Dev — PHP Laravel & Travel Tech Developer | 6+ Years Experience',
-            'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 6+ years experience, 70+ clients worldwide, and creator of CustomerNearMe SaaS used by 350+ freelancers.',
+            'title' => 'About Younas Dev — PHP Laravel & Travel Tech Developer | 7+ Years Experience',
+            'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 7+ years experience, 100+ clients worldwide, and creator of CustomerNearMe SaaS used by 1,000+ freelancers.',
             'keywords' => 'about Younas Dev, PHP Laravel developer Pakistan, travel tech developer, SaaS builder, CustomerNearMe creator, 8 Clients Blueprint, freelance developer',
             'img' => asset('public/assets/images/personal/hero.png'),
         ];
@@ -130,7 +130,7 @@ public function home()
                 'https://www.facebook.com/YounasDev'
             ],
             'image' => asset('public/assets/images/personal/hero.png'),
-            'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 6+ years of experience, 70+ clients worldwide, and creator of CustomerNearMe and the 8 Clients Blueprint.',
+            'description' => 'Younas Dev is a Pakistan-based PHP Laravel developer & Travel Tech expert with 7+ years of experience, 100+ clients worldwide, and creator of CustomerNearMe and the 8 Clients Blueprint.',
             'worksFor' => [
                 '@type' => 'Organization',
                 'name' => 'Younas Dev',
@@ -205,7 +205,7 @@ public function home()
             'name' => 'Younas Dev',
             'image' => asset('public/assets/images/profile-pic.png'),
             'url' => url('/services'),
-            'description' => 'Custom Laravel development, API integration, and AI-powered solutions for startups and enterprises. Hire a seasoned developer with 5+ years experience.',
+            'description' => 'Custom Laravel development, API integration, and AI-powered solutions for startups and enterprises. Hire a seasoned developer with 7+ years experience.',
             'address' => [
                 '@type' => 'PostalAddress',
                 'addressLocality' => 'Lahore',
@@ -244,7 +244,7 @@ public function home()
     {
         $seo = [
             'title' => 'Projects — Younas Dev | Laravel, Travel Tech & SaaS Portfolio',
-            'description' => 'Real projects by Younas Dev: travel booking platforms, SaaS apps, APIs, and lead generation systems. 70+ clients, 6+ years of PHP Laravel development.',
+            'description' => 'Real projects by Younas Dev: travel booking platforms, SaaS apps, APIs, and lead generation systems. 100+ clients, 7+ years of PHP Laravel development.',
             'keywords' => 'Younas Dev projects, Laravel portfolio, travel booking platform, SaaS development, PHP projects, CustomerNearMe, PHPTRAVELS developer',
             'img' => asset('public/assets/images/personal/hero.png'),
         ];
@@ -411,7 +411,7 @@ public function sitemap()
                 'name' => 'How many years of experience does Younas Dev have?',
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
-                    'text' => 'Younas Dev has 6+ years of experience, having worked with 70+ clients worldwide and generated over 10,000 leads.'
+                    'text' => 'Younas Dev has 7+ years of experience, having worked with 100+ clients worldwide and generated over 50,000 leads.'
                 ]
             ],
             [
@@ -419,7 +419,7 @@ public function sitemap()
                 'name' => 'What is CustomerNearMe?',
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
-                    'text' => 'CustomerNearMe is a SaaS tool built by Younas Dev that helps freelancers find local business leads using Google Maps data. It is used by 350+ freelancers.'
+                    'text' => 'CustomerNearMe is a SaaS tool built by Younas Dev that helps freelancers find local business leads using Google Maps data. It is used by 1,000+ freelancers.'
                 ]
             ],
             [
@@ -442,7 +442,7 @@ public function sitemap()
     {
     $seo = [
         'title' => 'Blog — Younas Dev | Laravel, Travel Tech & Freelancing Tips',
-        'description' => 'Read practical guides on PHP Laravel, travel tech, SaaS building, and freelance client acquisition by Younas Dev. Real insights from 6+ years and 70+ clients.',
+        'description' => 'Read practical guides on PHP Laravel, travel tech, SaaS building, and freelance client acquisition by Younas Dev. Real insights from 7+ years and 100+ clients.',
         'keywords' => 'Younas Dev blog, Laravel tutorials, PHP tips, travel tech blog, freelance client hunting, SaaS builder blog, CustomerNearMe, 8 Clients Blueprint',
         'img' => asset('public/assets/images/personal/hero.png'),
     ];

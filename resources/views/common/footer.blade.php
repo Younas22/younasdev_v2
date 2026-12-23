@@ -14,7 +14,7 @@
                         </div>
                     </div>
                     <p class="text-gray-500 text-sm leading-relaxed">
-                        6+ years building travel websites, running a Local SEO agency, and creating digital products. 70+ happy clients worldwide.
+                        7+ years building travel websites, running a Local SEO agency, and creating digital products. 100+ happy clients worldwide.
                     </p>
                 </div>
 

@@ -66,7 +66,7 @@
         <div class="yd-hero-copy">
             <h1>Younas Dev builds booking platforms and SaaS that bring in clients.</h1>
             <p class="yd-lead">
-                I'm a software engineer in Pakistan with 6+ years in PHP Laravel, travel tech and local SEO.
+                I'm a software engineer in Pakistan with 7+ years in PHP Laravel, travel tech and local SEO.
                 I build systems that generate bookings, leads and revenue, not just websites.
             </p>
             <div class="yd-actions">
@@ -125,10 +125,10 @@
     {{-- 2. FACTS --}}
     <section class="yd-facts yd-wrap">
         <dl class="yd-numbers" data-play>
-            <div><dt>years of experience</dt><dd data-count="6" data-suffix="+">6+</dd></div>
-            <div><dt>clients worldwide</dt><dd data-count="70" data-suffix="+">70+</dd></div>
-            <div><dt>SaaS users</dt><dd data-count="350" data-suffix="+">350+</dd></div>
-            <div><dt>leads generated</dt><dd data-count="10000" data-suffix="+">10,000+</dd></div>
+            <div><dt>years of experience</dt><dd data-count="7" data-suffix="+">7+</dd></div>
+            <div><dt>clients worldwide</dt><dd data-count="100" data-suffix="+">100+</dd></div>
+            <div><dt>SaaS users</dt><dd data-count="1000" data-suffix="+">1,000+</dd></div>
+            <div><dt>leads generated</dt><dd data-count="50000" data-suffix="+">50,000+</dd></div>
         </dl>
         <div class="yd-about">
             <p>
@@ -186,7 +186,7 @@
                     </p>
                     <p>
                         That's when I started building CustomerNearMe. It turns Google Maps into your personal client pipeline, with
-                        real businesses, real leads and no platform fees. <strong>350+ freelancers use it, and it has found 10K+ real leads.</strong>
+                        real businesses, real leads and no platform fees. <strong>1,000+ freelancers use it, and it has found 50K+ real leads.</strong>
                     </p>
                     <ul class="yd-ticks">
                         <li>Built from my own struggle as a freelancer</li>

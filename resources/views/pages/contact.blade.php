@@ -122,7 +122,7 @@
             <div class="text-center">
                 <p class="text-xs text-gray-600">
                     <i class="fas fa-clock mr-1"></i>
-                    Typically responds within a few hours · 6+ Years · 70+ Clients
+                    Typically responds within a few hours · 7+ Years · 100+ Clients
                 </p>
             </div>
 
